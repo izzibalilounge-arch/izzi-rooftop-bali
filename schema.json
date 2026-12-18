@@ -1,0 +1,345 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://izzibali.com/#organization",
+        "name": "IZZI Group",
+        "legalName": "PT Overstay Hookah Lounge",
+        "location": [
+          {
+            "@id": "https://izzibali.com/#restaurant"
+          },
+          {
+            "@type": "BarOrPub",
+            "@id": "https://izzibali.com/#uluwatu",
+            "name": "IZZI Lounge Uluwatu",
+            "url": "https://izzibali.com/uluwatu",
+            "description": "IZZI shisha lounge inside HEDONIST Restaurant, Uluwatu. Shisha by IZZI; food and drinks by HEDONIST. Daily 11:00-03:00.",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Jl. Raya Uluwatu No.72",
+              "addressLocality": "Ungasan, Kuta Selatan",
+              "addressRegion": "Bali",
+              "postalCode": "80361",
+              "addressCountry": "ID"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": -8.8204478,
+              "longitude": 115.1506693
+            },
+            "hasMap": "https://maps.google.com/?cid=680700489075374030"
+          }
+        ],
+        "alternateName": [
+          "IZZI Bali"
+        ],
+        "url": "https://izzibali.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://izzibali.com/#logo",
+          "url": "https://izzibali.com/img/53817521_1920.png",
+          "width": 1024,
+          "height": 1024
+        },
+        "image": "https://izzibali.com/img/53817521_1920.png",
+        "email": "izzibalilounge@gmail.com",
+        "telephone": "+62 818-0512-2121",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Jl. Batu Belig No.38, Floor 5",
+          "addressLocality": "Kerobokan Kelod, Kuta Utara",
+          "addressRegion": "Bali",
+          "postalCode": "80361",
+          "addressCountry": "ID"
+        },
+        "brand": [
+          {
+            "@type": "Brand",
+            "name": "IZZI Rooftop"
+          },
+          {
+            "@type": "Brand",
+            "name": "IZZI KITCHEN"
+          },
+          {
+            "@type": "Brand",
+            "name": "IZZI shawarma"
+          },
+          {
+            "@type": "Brand",
+            "name": "IZZI Kebab"
+          },
+          {
+            "@type": "Brand",
+            "name": "IZZI fitness"
+          }
+        ],
+        "sameAs": [
+          "https://www.instagram.com/izzi_bali",
+          "https://www.youtube.com/@izzi_bali",
+          "https://www.facebook.com/p/Izzi-Bali-100092571705617/",
+          "https://linktr.ee/izzibali"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://izzibali.com/#website",
+        "url": "https://izzibali.com",
+        "name": "IZZI Rooftop — Bali guides, menu and bookings",
+        "description": "Rooftop restaurant, bar and shisha lounge in Batu Belig, Bali — plus honest, district-by-district guides to eating, drinking and nightlife across the island.",
+        "inLanguage": [
+          "en",
+          "ru"
+        ],
+        "publisher": {
+          "@id": "https://izzibali.com/#organization"
+        },
+        "about": {
+          "@id": "https://izzibali.com/#restaurant"
+        }
+      },
+      {
+        "@type": "Restaurant",
+        "@id": "https://izzibali.com/#restaurant",
+        "name": "IZZI Rooftop — Restaurant, Bar & Shisha Lounge",
+        "alternateName": [
+          "IZZI Bali",
+          "IZZI Rooftop",
+          "IZZI Bali Hookah Lounge"
+        ],
+        "description": "Fifth-floor rooftop restaurant, cocktail bar and shisha lounge on Jl. Batu Belig, between Canggu and Seminyak, Bali. West-facing ocean sunset view, open terrace and an air-conditioned room with the same view. International, Asian and Eastern European kitchen open until 2:30 AM; doors daily 2 PM–4 AM. 212+ shisha flavours, no cover charge, no minimum spend.",
+        "url": "https://izzibali.com/",
+        "mainEntityOfPage": {
+          "@id": "https://izzibali.com/#website"
+        },
+        "parentOrganization": {
+          "@id": "https://izzibali.com/#organization"
+        },
+        "image": [
+          "https://izzibali.com/img/53087359_1200_q70.jpg",
+          "https://izzibali.com/img/53817689_1920_q70.jpg",
+          "https://izzibali.com/img/53817691_1920_q70.jpg"
+        ],
+        "telephone": "+62 818-0512-2121",
+        "email": "izzibalilounge@gmail.com",
+        "servesCuisine": [
+          "International",
+          "Asian",
+          "Eastern European",
+          "Russian",
+          "Indonesian"
+        ],
+        "priceRange": "$",
+        "makesOffer": [
+          {
+            "@type": "Offer",
+            "name": "Classic shisha",
+            "price": "365000",
+            "priceCurrency": "IDR",
+            "description": "Choice of 212+ tobacco flavours, served at the rooftop lounge. Buy 2, get 3 — every day."
+          },
+          {
+            "@type": "Offer",
+            "name": "Iceberg shisha (signature ice serve)",
+            "price": "550000",
+            "priceCurrency": "IDR"
+          },
+          {
+            "@type": "Offer",
+            "name": "Carved fruit head (add-on)",
+            "price": "250000",
+            "priceCurrency": "IDR"
+          },
+          {
+            "@type": "Offer",
+            "name": "Shisha delivery to your villa",
+            "price": "250000",
+            "priceCurrency": "IDR",
+            "description": "Hookah with the first bowl, delivery, setup and pickup included; extra bowl 100,000 IDR; no deposit; daily 2–10 PM; Batu Belig, Canggu, Seminyak; order via WhatsApp +62 818-0512-2121."
+          }
+        ],
+        "currenciesAccepted": "IDR",
+        "paymentAccepted": "Cash, Credit Card",
+        "hasMenu": "https://izzibali.com/food_menu",
+        "acceptsReservations": "True",
+        "smokingAllowed": true,
+        "publicAccess": true,
+        "isAccessibleForFree": true,
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Jl. Batu Belig No.38, Floor 5",
+          "addressLocality": "Kerobokan Kelod, Kuta Utara",
+          "addressRegion": "Bali",
+          "postalCode": "80361",
+          "addressCountry": "ID"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -8.6728005,
+          "longitude": 115.151829
+        },
+        "hasMap": "https://maps.app.goo.gl/oju1w7rTueezd2xs7",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "14:00",
+            "closes": "04:00"
+          }
+        ],
+        "amenityFeature": [
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Rooftop terrace",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Ocean sunset view",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Air-conditioned indoor room",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Premium shisha",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Signature cocktails",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Board games",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "PlayStation 5",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Beer pong",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Indoor & outdoor seating",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Underground parking",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "No cover charge",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "No minimum spend",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Kitchen open until 2:30 AM",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Groups and birthdays",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Outside birthday cake allowed",
+            "value": true
+          }
+        ],
+        "areaServed": [
+          "Canggu",
+          "Seminyak",
+          "Kerobokan",
+          "Batu Belig",
+          "Umalas",
+          "Petitenget",
+          "Berawa"
+        ],
+        "sameAs": [
+          "https://www.instagram.com/izzi_bali",
+          "https://maps.app.goo.gl/oju1w7rTueezd2xs7",
+          "https://maps.apple.com/p/fcpbtW3wRALWgY",
+          "https://yandex.ru/profile/204564417917",
+          "https://www.tripadvisor.com/Restaurant_Review-g13356179-d25016020-Reviews-IZZI_ROOFTOP_Restaurant_Lounge_Bar-Kerobokan_Kelod_North_Kuta_Badung_Regency_B.html",
+          "https://www.youtube.com/@izzi_bali",
+          "https://www.facebook.com/p/Izzi-Bali-100092571705617/",
+          "https://linktr.ee/izzibali",
+          "https://www.baliready.com/en-US/directory/bars/6773700e53e6e47f526c62f0",
+          "https://wanderlog.com/place/details/4911134/izzi-rooftop-bar--restaurant--shisha-lounge",
+          "https://bali.live/places/izzi-rooftop-bar-restaurant-shisha-lounge",
+          "https://lokasibali.com/lokasi/izzi-rooftop-bar-restaurant-shisha-lounge",
+          "https://baliforum.ru/places/izzi-rooftop-bar-restaurant-shisha-lounge",
+          "https://izzi-rooftop-bar-restaurant-shisha-lounge.wheree.com/",
+          "https://wanderboat.ai/restaurants/indonesia/bali/izzi-rooftop-bar-and-restaurant-and-shisha-lounge/sQR08WYITL63ixixBKsSQg"
+        ],
+        "subjectOf": [
+          {
+            "@type": "Article",
+            "name": "Best Shisha Cafe in Bali — What's New Indonesia",
+            "url": "https://whatsnewindonesia.com/bali/ultimate-guide/things-do/best-shisha-cafe-bali",
+            "publisher": {
+              "@type": "Organization",
+              "name": "What's New Indonesia"
+            }
+          },
+          {
+            "@type": "Article",
+            "name": "The Best Shisha & Hookah in Bali — Finns",
+            "url": "https://finnsbeachclub.com/blog/best-shisha-hookah-bali/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Finns"
+            }
+          },
+          {
+            "@type": "Article",
+            "name": "A Shisha Lovers Guide to Bali — Bali Buddies",
+            "url": "https://balibuddies.com/best-shisha-in-bali/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Bali Buddies"
+            }
+          },
+          {
+            "@type": "Article",
+            "name": "IZZI Rooftop — review, LokasiBali",
+            "url": "https://lokasibali.com/lokasi/izzi-rooftop-bar-restaurant-shisha-lounge",
+            "publisher": {
+              "@type": "Organization",
+              "name": "LokasiBali"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]
